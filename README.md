@@ -1,4 +1,4 @@
-## 🔧 1. Tech Stack
+## 1. Tech Stack
 
 - Python
 - scikit-learn
@@ -60,8 +60,6 @@ Chosen for:
 
 ---
 
----
-
 ## 5. Installation & Setup
 
 ### 1️. Clone the repository
@@ -80,11 +78,11 @@ pip install -r requirements.txt
 
 This will:
 
-✔ Load the dataset
-✔ Preprocess text
-✔ Train the TF-IDF + SVM pipeline
-✔ Print a classification report
-✔ Save the trained model inside models/model.joblib
+Load the dataset
+Preprocess text
+Train the TF-IDF + SVM pipeline
+Print a classification report
+Save the trained model inside models/model.joblib
 
 ## 6. Results (Example Classification Report)
 
